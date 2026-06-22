@@ -1,15 +1,15 @@
 {
   "interpretation": {
-    "gas_energy_index": 18.636,
+    "gas_energy_index": 18.119,
     "thermal_stability": 0.99,
-    "moisture_risk": 0.551,
-    "oxygen_risk": 0.206,
-    "vibration_risk": 0.238,
-    "conversion_index": 0.77,
+    "moisture_risk": 0.573,
+    "oxygen_risk": 0.226,
+    "vibration_risk": 0.222,
+    "conversion_index": 0.759,
     "process_state": "conversao_intermediaria"
   },
   "formulation": {
-    "formulation_id": "TC-AI-FORM-854AB191B7",
+    "formulation_id": "TC-AI-FORM-065973FEBC",
     "target_product": "carvao_ativado_tecnico",
     "components": [
       {
@@ -52,8 +52,8 @@
     "technical_rationale": "A formulação foi gerada pela THERMOCARBON AI® considerando a combinação das matrizes Caroço de açaí, Macaúba, Casca de coco seco, com carbono fixo médio estimado de 38.00%, cinzas de 5.67% e umidade de 27.00%. O produto-alvo é carvao_ativado_tecnico, exigindo equilíbrio entre estabilidade térmica, formação carbonácea, controle mineral e desenvolvimento estrutural de porosidade. A área superficial predita é de aproximadamente 1415.15 m²/g, valor estimado pelo modelo interno de correlação entre carbono fixo, índice lignocelulósico, umidade, cinzas e objetivo funcional do material."
   },
   "control_command": {
-    "command_id": "TC-AI-CMD-4DF1C3F121",
-    "timestamp": "2026-06-12T19:51:34.203196",
+    "command_id": "TC-AI-CMD-4654D0D66E",
+    "timestamp": "2026-06-21T18:12:34.082453",
     "temperature_setpoint_c": 780.0,
     "heating_rate_c_min": 8.0,
     "vapor_flow_setpoint_kg_h": 12.0,
@@ -64,23 +64,23 @@
     "corrective_action": "manter regime adaptativo estável"
   },
   "quality_prediction": {
-    "quality_score_percent": 77.26,
+    "quality_score_percent": 76.93,
     "classification": "adequado",
     "surface_score": 1.0,
     "ash_score": 0.738,
     "moisture_score": 0.0,
     "carbon_score": 0.905
   },
-  "technical_report": "RELATÓRIO TÉCNICO AUTOMÁTICO — THERMOCARBON AI®\nArquitetura Cognitiva de Reengenharia Molecular Carbonácea\nData UTC: 2026-06-12T19:51:34.203196\n\nA THERMOCARBON AI® executou ciclo de interpretação multissensorial, formulação adaptativa, previsão de qualidade e comando termoenergético autônomo para produção de carvao_ativado_tecnico. As matérias-primas interpretadas foram: Caroço de açaí (Euterpe oleracea), classe lignocelulosica, problema ambiental: Passivo amazônico urbano e agroindustrial de alto volume.; Macaúba (Acrocomia aculeata), classe oleaginosa, problema ambiental: Resíduo fibroso e oleaginoso subaproveitado em cadeias agroindustriais.; Casca de coco seco (Cocos nucifera), classe fibrosa, problema ambiental: Resíduo fibroso abundante com elevada resistência à degradação ambiental..\n\nA formulação cognitiva gerada recebeu o identificador TC-AI-FORM-854AB191B7 e foi composta por: Caroço de açaí: 25.71% como matriz carbonácea primária; Macaúba: 25.71% como matriz carbonácea primária; Casca de coco seco: 25.71% como matriz carbonácea primária; Biochar micronizado de alta pureza: 5.14% como reforço de carbono fixo e estabilidade térmica; Modulador físico de porosidade: 12.84% como indução controlada de micro e mesoporos; Condicionamento térmico-hídrico inteligente: 4.88% como redução funcional da umidade e estabilização da massa. O modelo estimou carbono fixo de 38.00%, teor de cinzas de 5.67%, umidade média de 27.00%, rendimento oleaginoso potencial de 10.00% e rendimento carbonáceo estimado de 396.67 g/kg.\n\nA área superficial prevista para o material final foi de 1415.15 m²/g. A justificativa técnica da formulação foi a seguinte: A formulação foi gerada pela THERMOCARBON AI® considerando a combinação das matrizes Caroço de açaí, Macaúba, Casca de coco seco, com carbono fixo médio estimado de 38.00%, cinzas de 5.67% e umidade de 27.00%. O produto-alvo é carvao_ativado_tecnico, exigindo equilíbrio entre estabilidade térmica, formação carbonácea, controle mineral e desenvolvimento estrutural de porosidade. A área superficial predita é de aproximadamente 1415.15 m²/g, valor estimado pelo modelo interno de correlação entre carbono fixo, índice lignocelulósico, umidade, cinzas e objetivo funcional do material.\n\nA interpretação do estado operacional indicou o estado cognitivo \"conversao_intermediaria\", com índice de conversão de 0.77, índice energético gasoso de 18.636, risco hídrico de 0.551 e risco oxidativo de 0.206.\n\nO comando autônomo gerado pelo controlador cognitivo TC-AI-CMD-4DF1C3F121 definiu temperatura-alvo de 780.00 °C, taxa de aquecimento de 8.00 °C/min, fluxo de vapor de 12.00 kg/h, alimentação de 50.00 kg/h, tempo de residência molecular de 75.00 minutos, limite de oxigênio de 2.00% e recirculação gasosa de 35.00%. A ação corretiva recomendada foi: manter regime adaptativo estável.\n\nA predição de qualidade final indicou pontuação de 77.26%, com classificação técnica \"adequado\". Esse resultado representa uma estimativa computacional baseada em correlação entre formulação, carbono fixo, cinzas, umidade, área superficial prevista e estabilidade do estado operacional.",
-  "memory_record_id": "TC-AI-MEM-218914D1E3",
+  "technical_report": "RELATÓRIO TÉCNICO AUTOMÁTICO — THERMOCARBON AI®\nArquitetura Cognitiva de Reengenharia Molecular Carbonácea\nData UTC: 2026-06-21T18:12:34.082453\n\nA THERMOCARBON AI® executou ciclo de interpretação multissensorial, formulação adaptativa, previsão de qualidade e comando termoenergético autônomo para produção de carvao_ativado_tecnico. As matérias-primas interpretadas foram: Caroço de açaí (Euterpe oleracea), classe lignocelulosica, problema ambiental: Passivo amazônico urbano e agroindustrial de alto volume.; Macaúba (Acrocomia aculeata), classe oleaginosa, problema ambiental: Resíduo fibroso e oleaginoso subaproveitado em cadeias agroindustriais.; Casca de coco seco (Cocos nucifera), classe fibrosa, problema ambiental: Resíduo fibroso abundante com elevada resistência à degradação ambiental..\n\nA formulação cognitiva gerada recebeu o identificador TC-AI-FORM-065973FEBC e foi composta por: Caroço de açaí: 25.71% como matriz carbonácea primária; Macaúba: 25.71% como matriz carbonácea primária; Casca de coco seco: 25.71% como matriz carbonácea primária; Biochar micronizado de alta pureza: 5.14% como reforço de carbono fixo e estabilidade térmica; Modulador físico de porosidade: 12.84% como indução controlada de micro e mesoporos; Condicionamento térmico-hídrico inteligente: 4.88% como redução funcional da umidade e estabilização da massa. O modelo estimou carbono fixo de 38.00%, teor de cinzas de 5.67%, umidade média de 27.00%, rendimento oleaginoso potencial de 10.00% e rendimento carbonáceo estimado de 396.67 g/kg.\n\nA área superficial prevista para o material final foi de 1415.15 m²/g. A justificativa técnica da formulação foi a seguinte: A formulação foi gerada pela THERMOCARBON AI® considerando a combinação das matrizes Caroço de açaí, Macaúba, Casca de coco seco, com carbono fixo médio estimado de 38.00%, cinzas de 5.67% e umidade de 27.00%. O produto-alvo é carvao_ativado_tecnico, exigindo equilíbrio entre estabilidade térmica, formação carbonácea, controle mineral e desenvolvimento estrutural de porosidade. A área superficial predita é de aproximadamente 1415.15 m²/g, valor estimado pelo modelo interno de correlação entre carbono fixo, índice lignocelulósico, umidade, cinzas e objetivo funcional do material.\n\nA interpretação do estado operacional indicou o estado cognitivo \"conversao_intermediaria\", com índice de conversão de 0.759, índice energético gasoso de 18.119, risco hídrico de 0.573 e risco oxidativo de 0.226.\n\nO comando autônomo gerado pelo controlador cognitivo TC-AI-CMD-4654D0D66E definiu temperatura-alvo de 780.00 °C, taxa de aquecimento de 8.00 °C/min, fluxo de vapor de 12.00 kg/h, alimentação de 50.00 kg/h, tempo de residência molecular de 75.00 minutos, limite de oxigênio de 2.00% e recirculação gasosa de 35.00%. A ação corretiva recomendada foi: manter regime adaptativo estável.\n\nA predição de qualidade final indicou pontuação de 76.93%, com classificação técnica \"adequado\". Esse resultado representa uma estimativa computacional baseada em correlação entre formulação, carbono fixo, cinzas, umidade, área superficial prevista e estabilidade do estado operacional.",
+  "memory_record_id": "TC-AI-MEM-FB542435E9",
   "_meta": {
-    "cycle_count": 1432,
-    "timestamp": "2026-06-12T19:51:34.204208",
+    "cycle_count": 1,
+    "timestamp": "2026-06-21T18:12:34.082453",
     "sensor_frame": {
-      "reactor_temperature_c": 726.93,
-      "pressure_bar": 1.13,
-      "moisture_percent": 33.06,
-      "oxygen_percent": 1.65
+      "reactor_temperature_c": 727.32,
+      "pressure_bar": 1.16,
+      "moisture_percent": 34.38,
+      "oxygen_percent": 1.81
     }
   }
 }
